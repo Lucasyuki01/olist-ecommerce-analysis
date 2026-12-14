@@ -1,0 +1,13 @@
+-- Escreva uma query por pergunta. Salve o resultado em docs/ com 1 a 2 frases de insight.
+-- Dificuldade: [F] facil, [M] medio, [D] dificil
+
+-- Q1 [F] Receita (price) e numero de pedidos por mes. Qual a tendencia?
+-- Q2 [F] Top 10 categorias por receita (use a tabela de traducao para ingles).
+-- Q3 [M] Crescimento mes a mes (%) da receita. Use LAG().
+-- Q4 [M] Ticket medio por estado do cliente. Onde o ticket e maior e o frete pesa mais?
+-- Q5 [M] Tempo medio de entrega (dias) vs prazo estimado. % de pedidos entregues com atraso, por estado.
+-- Q6 [M] Relacao entre atraso na entrega e review_score. Atraso derruba a nota?
+-- Q7 [D] Retencao: % de clientes (customer_unique_id) que compraram mais de uma vez. Cohort por mes da primeira compra.
+-- Q8 [D] RFM: segmente clientes por Recencia, Frequencia e Valor (NTILE). Descreva 4 segmentos e a acao para cada.
+-- Q9 [D] Categorias que mais crescem vs categorias que mais caem (primeiros 6 meses vs ultimos 6 do periodo completo).
+-- Q10 [D] Curva ABC: quais produtos/vendedores concentram 80% da receita?

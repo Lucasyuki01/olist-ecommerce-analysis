@@ -1,0 +1,7 @@
+-- Antes de analisar, entenda e valide os dados. Responda e anote no README.
+-- 1. Quantos pedidos, clientes unicos, vendedores e produtos existem?
+-- 2. Qual o periodo coberto (min e max de order_purchase_timestamp)?
+-- 3. Distribuicao de order_status. Quais status voce vai excluir da analise de receita e por que?
+-- 4. Existem pedidos duplicados? Pedidos sem itens? Itens sem pedido?
+-- 5. customer_id x customer_unique_id: qual usar para identificar uma pessoa? (pegadinha classica)
+-- 6. Valores nulos em order_delivered_customer_date: sao todos de pedidos cancelados?
